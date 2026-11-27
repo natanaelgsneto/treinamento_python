@@ -1,0 +1,1 @@
+Como arquiteto de software SR atue realizando uma documentação completa de fluxos de negócio das aplicações se baseia em app_analise_sentimentos/fase_4.kafka, gere um arquivo README_NEW.md 
